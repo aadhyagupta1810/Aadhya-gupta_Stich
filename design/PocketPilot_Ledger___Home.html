@@ -1,0 +1,327 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The PocketPilot Ledger — Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="7f67cc390f11cd60===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#1A1816',
+        'light-on-primary': '#F7F3EB',
+        'light-primary-container': '#EFE9DC',
+        'light-on-primary-container': '#1A1816',
+        'light-secondary': '#1D6A4A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCECE4',
+        'light-on-secondary-container': '#103D2A',
+        'light-tertiary': '#A32A1A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#F7DFDC',
+        'light-on-tertiary-container': '#6B190E',
+        'light-error': '#A32A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#F7DFDC',
+        'light-on-error-container': '#6B190E',
+        'light-background': '#F7F3EB',
+        'light-on-background': '#1A1816',
+        'light-surface': '#F7F3EB',
+        'light-surface-dim': '#E4DCCB',
+        'light-surface-bright': '#FAF7F0',
+        'light-surface-container-lowest': '#FAF7F0',
+        'light-surface-container-low': '#EFE9DC',
+        'light-surface-container': '#E9E1D2',
+        'light-surface-container-high': '#E4DCCB',
+        'light-surface-container-highest': '#DDD3C0',
+        'light-on-surface': '#1A1816',
+        'light-surface-variant': '#E4DCCB',
+        'light-on-surface-variant': '#5C554E',
+        'light-outline': '#5C554E',
+        'light-outline-variant': '#CFC5B2',
+        'light-inverse-surface': '#1A1816',
+        'light-inverse-on-surface': '#F7F3EB',
+        'light-inverse-primary': '#EFE9DC',
+        'light-shadow': '#1A1816',
+        'light-scrim': '#1A1816',
+        'light-success': '#1D6A4A',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCECE4',
+        'light-on-success-container': '#103D2A',
+        'light-warning': '#854D0E',
+        'light-on-warning': '#FFFFFF',
+        'light-warning-container': '#FEF3C7',
+        'light-on-warning-container': '#451A03',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '4px',
+        'xl': '6px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Newsreader"', 'sans-serif'],
+        'headline': ['"Newsreader"', 'sans-serif'],
+        'title': ['"Newsreader"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"IBM Plex Mono"', 'sans-serif'],
+        'mono': ['"IBM Plex Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['30px', { lineHeight: '36px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '15px', letterSpacing: '0.3px', fontWeight: '400' }],
+        'mono-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'mono-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface text-light-on-surface font-body antialiased flex flex-col">
+
+  <!-- Shared Editorial Masthead & Nav -->
+  <header class="border-b-2 border-light-primary bg-light-surface">
+    <div class="max-w-[1240px] mx-auto px-gutter-md md:px-gutter-lg py-gutter-md flex flex-wrap items-center justify-between gap-gutter-md border-b border-light-outline-variant">
+      <div class="flex flex-wrap items-baseline gap-gutter-md">
+        <span class="font-mono text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">Vol. 10 • October Edition</span>
+        <a href="../ledger-home/LedgerHome.html" class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">The PocketPilot Ledger</a>
+      </div>
+      <div class="flex items-center gap-gutter-md">
+        <span class="hidden sm:inline-block px-gutter-sm py-gutter-xs border border-light-primary bg-light-surface-container-low font-mono text-label-md uppercase" data-design-text-token="label-md">Local Browser Copy</span>
+        <button id="mobile-nav-btn" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 border border-light-primary bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav aria-label="Primary" class="hidden md:block max-w-[1240px] mx-auto px-gutter-lg">
+      <ul class="flex items-center gap-gutter-lg py-gutter-sm font-mono text-label-lg uppercase">
+        <li><a href="../ledger-home/LedgerHome.html" aria-current="page" class="inline-block px-gutter-md py-gutter-xs bg-light-primary text-light-on-primary">Home</a></li>
+        <li><a href="../ledger-planner/LedgerPlanner.html" class="inline-block px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">Budget Planner</a></li>
+        <li><a href="../ledger-expenses/LedgerExpenses.html" class="inline-block px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">Expense Tracker</a></li>
+        <li><a href="../ledger-savings/LedgerSavings.html" class="inline-block px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">Savings Goals</a></li>
+        <li><a href="../ledger-skills/LedgerSkills.html" class="inline-block px-gutter-sm py-gutter-xs text-light-on-surface-variant hover:text-light-on-surface">Money Skills</a></li>
+      </ul>
+    </nav>
+    <div id="mobile-nav" hidden class="md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm">
+      <ul class="flex flex-col gap-gutter-xs font-mono text-label-lg uppercase">
+        <li><a href="../ledger-home/LedgerHome.html" aria-current="page" class="block px-gutter-sm py-gutter-xs bg-light-primary text-light-on-primary">Home</a></li>
+        <li><a href="../ledger-planner/LedgerPlanner.html" class="block px-gutter-sm py-gutter-xs text-light-on-surface">Budget Planner</a></li>
+        <li><a href="../ledger-expenses/LedgerExpenses.html" class="block px-gutter-sm py-gutter-xs text-light-on-surface">Expense Tracker</a></li>
+        <li><a href="../ledger-savings/LedgerSavings.html" class="block px-gutter-sm py-gutter-xs text-light-on-surface">Savings Goals</a></li>
+        <li><a href="../ledger-skills/LedgerSkills.html" class="block px-gutter-sm py-gutter-xs text-light-on-surface">Money Skills</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1240px] w-full mx-auto px-gutter-md md:px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+
+    <!-- Lead Broadsheet Headline & Balance Sheet -->
+    <section class="border-b border-light-outline-variant pb-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-end">
+      <div class="lg:col-span-8 flex flex-col gap-gutter-md">
+        <p class="font-mono text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Student-First Rupee Gazette</p>
+        <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-balance text-light-on-surface" data-design-text-token="display-lg">
+          Every rupee accounted for, printed like a daily student ledger.
+        </h1>
+        <p class="font-body text-body-lg text-pretty max-w-prose text-light-on-surface-variant" data-design-text-token="body-lg">
+          Plan your monthly allowance across hostel, mess, metro, and study essentials. Log daily UPI spends, track savings milestones, and practice real trade-offs without connecting a bank account.
+        </p>
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+          <a href="../ledger-planner/LedgerPlanner.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[44px] bg-light-primary text-light-on-primary font-mono text-label-lg uppercase hover:opacity-90">Build my budget</a>
+          <a href="../ledger-skills/LedgerSkills.html" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm min-h-[44px] border border-light-primary bg-light-surface-container-low text-light-on-surface font-mono text-label-lg uppercase hover:bg-light-surface-container-high">Explore money skills</a>
+        </div>
+      </div>
+
+      <div class="lg:col-span-4 border-l-0 lg:border-l border-light-outline-variant lg:pl-gutter-lg flex flex-col gap-gutter-sm">
+        <p class="font-mono text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">October Snapshot</p>
+        <div class="flex justify-between font-mono text-mono-md tabular-nums">
+          <span class="text-light-on-surface-variant">Monthly allowance</span>
+          <span id="home-income" class="font-semibold">₹15,000</span>
+        </div>
+        <div class="flex justify-between font-mono text-mono-md tabular-nums">
+          <span class="text-light-on-surface-variant">Planned expenses</span>
+          <span id="home-planned" class="font-semibold">₹10,350</span>
+        </div>
+        <div class="flex justify-between font-mono text-mono-md tabular-nums">
+          <span class="text-light-on-surface-variant">Recorded spending</span>
+          <span id="home-recorded" class="font-semibold">₹2,140</span>
+        </div>
+        <div class="border-t border-light-primary pt-gutter-sm flex justify-between font-mono text-mono-lg tabular-nums">
+          <span>Remaining</span>
+          <span id="home-balance" class="text-light-secondary">₹4,650</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Column Broadsheet Front Page -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+
+      <!-- Column 1: Category Summary -->
+      <section class="lg:col-span-4 flex flex-col gap-gutter-md border-b lg:border-b-0 lg:border-r border-light-outline-variant pb-gutter-lg lg:pb-0 lg:pr-gutter-xl">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">I. Budget Summary</h2>
+          <a href="../ledger-planner/LedgerPlanner.html" class="font-mono text-label-md uppercase text-light-tertiary hover:underline">Edit plan →</a>
+        </div>
+        <div class="flex flex-col divide-y divide-light-outline-variant border-y border-light-primary font-body text-body-md" id="home-cat-list"></div>
+      </section>
+
+      <!-- Column 2: Recent Khata Tape -->
+      <section class="lg:col-span-4 flex flex-col gap-gutter-md border-b lg:border-b-0 lg:border-r border-light-outline-variant pb-gutter-lg lg:pb-0 lg:pr-gutter-xl">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">II. Recent Khata</h2>
+          <a href="../ledger-expenses/LedgerExpenses.html" class="font-mono text-label-md uppercase text-light-tertiary hover:underline">Log spend →</a>
+        </div>
+        <ul id="home-exp-list" class="flex flex-col divide-y divide-light-outline-variant border-y border-light-primary font-mono text-mono-sm"></ul>
+      </section>
+
+      <!-- Column 3: Savings & Dispatch -->
+      <section class="lg:col-span-4 flex flex-col gap-gutter-lg">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md" data-design-text-token="headline-md">III. Goals &amp; Dispatch</h2>
+          <a href="../ledger-savings/LedgerSavings.html" class="font-mono text-label-md uppercase text-light-tertiary hover:underline">All goals →</a>
+        </div>
+
+        <div class="p-gutter-md border-2 border-light-primary bg-light-surface-container-low flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between">
+            <h3 class="font-headline text-title-lg" data-design-text-token="title-lg">Refurbished Laptop</h3>
+            <span id="home-goal-pct" class="font-mono text-mono-md font-semibold text-light-secondary tabular-nums">64%</span>
+          </div>
+          <div class="w-full h-2.5 bg-light-surface-container-high border border-light-primary">
+            <div id="home-goal-bar" class="h-full bg-light-secondary" style="width: 64%"></div>
+          </div>
+          <p id="home-goal-txt" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">₹16,000 saved of ₹25,000</p>
+        </div>
+
+        <article class="p-gutter-md border border-light-outline-variant bg-light-surface-container-low flex flex-col gap-gutter-sm">
+          <p class="font-mono text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Scam Watch • Featured Lesson</p>
+          <h3 class="font-headline text-title-lg" data-design-text-token="title-lg">Why receiving money on UPI never needs your PIN</h3>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Entering a UPI PIN or approving a collect request always sends funds out. Read the 3-minute guide or test yourself in the 5-scenario simulator.
+          </p>
+          <a href="../ledger-skills/LedgerSkills.html" class="self-start font-mono text-label-md uppercase text-light-primary underline">Open Money Skills →</a>
+        </article>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="border-t-2 border-light-primary bg-light-surface-container-low mt-gutter-xl">
+    <div class="max-w-[1240px] mx-auto px-gutter-md md:px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+      <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+        Stored locally in your browser. No bank connection, no external servers—your numbers stay on this device.
+      </p>
+      <span class="font-mono text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">PocketPilot Ledger • INR (₹)</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById('mobile-nav-btn');
+      const nav = document.getElementById('mobile-nav');
+      if (btn && nav) {
+        btn.addEventListener('click', () => {
+          const open = nav.hidden;
+          nav.hidden = !open;
+          btn.setAttribute('aria-expanded', String(open));
+        });
+      }
+
+      const fallback = {
+        income: 15000,
+        categories: { 'Hostel & rent': 4500, 'Food & mess': 2800, 'Transport & metro': 900, 'Study materials': 850, 'Subscriptions': 500, 'Social & chai': 800 },
+        expenses: [
+          { id: 1, amount: 850, category: 'Study materials', date: '2026-10-12', desc: 'Engineering mechanics textbook' },
+          { id: 2, amount: 420, category: 'Transport & metro', date: '2026-10-11', desc: 'Metro smart card recharge' },
+          { id: 3, amount: 680, category: 'Food & mess', date: '2026-10-10', desc: 'Mess extras & weekend tiffin' },
+          { id: 4, amount: 190, category: 'Social & chai', date: '2026-10-09', desc: 'Library chai & snacks' }
+        ],
+        goals: [{ id: 1, name: 'Refurbished Laptop', target: 25000, saved: 16000, due: 'March 2027' }]
+      };
+      let state = fallback;
+      try {
+        const raw = window.localStorage.getItem('pocketpilot_ledger_v1');
+        if (raw) state = JSON.parse(raw);
+      } catch (e) {}
+
+      const fmt = (n) => '₹' + Math.round(n).toLocaleString('en-IN');
+      const planned = Object.values(state.categories).reduce((a, b) => a + b, 0);
+      const recorded = state.expenses.reduce((a, b) => a + b.amount, 0);
+      const bal = state.income - planned;
+
+      document.getElementById('home-income').textContent = fmt(state.income);
+      document.getElementById('home-planned').textContent = fmt(planned);
+      document.getElementById('home-recorded').textContent = fmt(recorded);
+      const balEl = document.getElementById('home-balance');
+      balEl.textContent = fmt(bal);
+      balEl.className = bal < 0 ? 'text-light-tertiary' : 'text-light-secondary';
+
+      const catList = document.getElementById('home-cat-list');
+      Object.entries(state.categories).forEach(([k, v]) => {
+        const row = document.createElement('div');
+        row.className = 'py-gutter-sm flex items-center justify-between gap-gutter-sm';
+        row.innerHTML = `<span>${k}</span><span class="font-mono tabular-nums font-medium">${fmt(v)}</span>`;
+        catList.appendChild(row);
+      });
+
+      const expList = document.getElementById('home-exp-list');
+      state.expenses.slice(0, 4).forEach((x) => {
+        const li = document.createElement('li');
+        li.className = 'py-gutter-sm flex items-center justify-between gap-gutter-sm';
+        li.innerHTML = `<div><p class="font-body font-medium text-light-on-surface">${x.desc}</p><p class="text-light-on-surface-variant">${x.category} • ${x.date}</p></div><span class="tabular-nums font-semibold">${fmt(x.amount)}</span>`;
+        expList.appendChild(li);
+      });
+
+      if (state.goals && state.goals[0]) {
+        const g = state.goals[0];
+        const pct = Math.min(100, Math.round((g.saved / Math.max(1, g.target)) * 100));
+        document.getElementById('home-goal-pct').textContent = pct + '%';
+        document.getElementById('home-goal-bar').style.width = pct + '%';
+        document.getElementById('home-goal-txt').textContent = `${fmt(g.saved)} saved of ${fmt(g.target)}`;
+      }
+    })();
+  </script>
+
+
+</body></html>

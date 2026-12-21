@@ -1,0 +1,6 @@
+{
+  "name": "The PocketPilot Ledger",
+  "description": "A student-first Indian Rupee broadsheet ledger for monthly allowance planning, daily UPI expense tracking, savings goals, and scam-awareness skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
